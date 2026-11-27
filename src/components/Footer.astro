@@ -26,7 +26,7 @@ const columns = [
       { label: 'About', href: '/#about' },
       { label: 'Our process', href: '/#process' },
       { label: 'Why Karun', href: '/#why' },
-      { label: 'Careers', href: 'mailto:careers@karuntechnologies.com' },
+      { label: 'Careers', href: '/#contact' },
       { label: 'Contact', href: '/#contact' },
     ],
   },
@@ -44,12 +44,11 @@ const columns = [
         Your technology development partner — from the first napkin sketch to a
         validated, fundable product.
       </p>
-      <a class="footer-mail" href="mailto:info@karuntechnologies.com">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="2.5" y="5" width="19" height="14" rx="3" stroke="currentColor" stroke-width="1.6" />
-          <path d="m4 8 7.1 4.8a1.6 1.6 0 0 0 1.8 0L20 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+      <a class="footer-cta" href="/#contact">
+        Send an inquiry
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        info@karuntechnologies.com
       </a>
     </div>
 
@@ -70,12 +69,17 @@ const columns = [
 
     <div class="footer-col footer-col--contact">
       <h3>Get in touch</h3>
-      <ul>
-        <li><a href="mailto:vandad.talimi@karuntechnologies.com">vandad.talimi@karuntechnologies.com</a></li>
-        <li><a href="mailto:ali.pazahr@karuntechnologies.com">ali.pazahr@karuntechnologies.com</a></li>
-        <li><a href="mailto:info@karuntechnologies.com">info@karuntechnologies.com</a></li>
-        <li><a href="mailto:careers@karuntechnologies.com">careers@karuntechnologies.com</a></li>
-      </ul>
+      <p class="footer-desc">
+        For more information, send your request to the address below and we will
+        route it to the right person.
+      </p>
+      <a class="footer-mail" href="mailto:info@karuntechnologies.com">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2.5" y="5" width="19" height="14" rx="3" stroke="currentColor" stroke-width="1.6" />
+          <path d="m4 8 7.1 4.8a1.6 1.6 0 0 0 1.8 0L20 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        info@karuntechnologies.com
+      </a>
       <a class="footer-web" href="https://www.karuntechnologies.com">www.karuntechnologies.com</a>
     </div>
   </div>
@@ -153,6 +157,48 @@ const columns = [
     width: 16px;
     height: 16px;
     color: var(--brand-300);
+    flex-shrink: 0;
+  }
+
+  .footer-desc {
+    font-size: 0.885rem;
+    line-height: 1.65;
+    color: #86a3bb;
+    margin-bottom: 1.15rem;
+    max-width: 22rem;
+  }
+
+  .footer-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding: 0.66rem 1.15rem;
+    border-radius: 999px;
+    background: rgba(0, 112, 192, 0.22);
+    border: 1px solid rgba(74, 168, 232, 0.45);
+    font-family: var(--font-display);
+    font-size: 0.845rem;
+    font-weight: 550;
+    color: #eaf4fd;
+    transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease),
+      transform 0.3s var(--ease);
+  }
+
+  .footer-cta:hover {
+    background: var(--brand);
+    border-color: var(--brand);
+    transform: translateY(-2px);
+  }
+
+  .footer-cta svg {
+    width: 15px;
+    height: 15px;
+    transition: transform 0.35s var(--ease);
+  }
+
+  .footer-cta:hover svg {
+    transform: translateX(3px);
   }
 
   .footer-col h3 {
@@ -172,7 +218,7 @@ const columns = [
     gap: 0.62rem;
   }
 
-  .footer-col a {
+  .footer-col ul a {
     font-size: 0.895rem;
     color: #90abc2;
     transition: color 0.25s var(--ease), transform 0.25s var(--ease);
@@ -180,7 +226,7 @@ const columns = [
     word-break: break-word;
   }
 
-  .footer-col a:hover {
+  .footer-col ul a:hover {
     color: #fff;
     transform: translateX(3px);
   }

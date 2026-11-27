@@ -15,8 +15,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </span>
       <h1>Inquiry received.</h1>
       <p>
-        Thank you for reaching out to Karun Technologies. We have your message
-        and will respond within two business days.
+        Thank you for reaching out to Karun Technologies. Your inquiry is on its
+        way to our team and we will respond within two business days. For
+        anything else, write to
+        <a class="thanks__mail" href="mailto:info@karuntechnologies.com">info@karuntechnologies.com</a>.
       </p>
       <div class="thanks__actions">
         <a class="btn" href="/">
@@ -25,7 +27,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             <path d="M16 10H5M8.5 5.5 4 10l4.5 4.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </a>
-        <a class="btn btn--ghost" href="mailto:info@karuntechnologies.com">Email us directly</a>
+        <a class="btn btn--ghost" href="mailto:info@karuntechnologies.com">
+          More information
+        </a>
       </div>
     </div>
   </section>
@@ -73,6 +77,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .thanks p {
     color: var(--ink-500);
     margin-bottom: 2rem;
+  }
+
+  .thanks__mail {
+    color: var(--brand-700);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 112, 192, 0.35);
+    text-underline-offset: 3px;
+    transition: color 0.25s var(--ease), text-decoration-color 0.25s var(--ease);
+  }
+
+  .thanks__mail:hover {
+    color: var(--brand);
+    text-decoration-color: var(--brand);
   }
 
   .thanks__actions {

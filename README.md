@@ -77,8 +77,7 @@ root-absolute URLs (`/_astro/...`) into relative ones (`_astro/...`). The same
 folder therefore works at a domain root, on a subdomain, in a sub-folder like
 `/karun/`, and even opened straight from disk.
 
-Deployment guides ship inside the package: `deploy/README.txt` (English) and
-`deploy/README-فارسی.md` (Persian).
+An upload guide ships inside the package as `deploy/README.txt`.
 
 ## Structure
 
