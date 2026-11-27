@@ -423,10 +423,20 @@ p {
 }
 
 .text-gradient {
-  background: linear-gradient(100deg, var(--brand-600) 0%, var(--brand) 45%, #35a8e8 100%);
+  background-image: linear-gradient(100deg, var(--brand-600) 0%, var(--brand) 45%, #35a8e8 100%);
   -webkit-background-clip: text;
   background-clip: text;
+  -webkit-text-fill-color: transparent;
   color: transparent;
+}
+
+/* Fallback: if gradient text is unsupported, keep solid brand colour on text */
+@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+  .text-gradient {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: var(--brand);
+  }
 }
 
 /* ---------- Reduced motion ---------- */

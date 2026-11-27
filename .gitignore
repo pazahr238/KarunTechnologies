@@ -21,3 +21,6 @@ yarn-error.log*
 # local tooling
 shot.mjs
 og.tmp.mjs
+
+# NOTE: deploy/ and karun-website-upload.zip are intentionally committed —
+# they are the ready-to-upload site, which is the deliverable for this repo.

@@ -543,10 +543,20 @@ const trlSteps = [
     letter-spacing: -0.035em;
     color: var(--ink-900);
     line-height: 1.15;
-    background: linear-gradient(120deg, var(--ink-900) 30%, var(--brand) 130%);
+    background-image: linear-gradient(120deg, var(--ink-900) 30%, var(--brand) 130%);
     -webkit-background-clip: text;
     background-clip: text;
+    -webkit-text-fill-color: transparent;
     color: transparent;
+  }
+
+  /* Solid ink if gradient text is unsupported */
+  @supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+    .stat__value {
+      background: none;
+      -webkit-text-fill-color: currentColor;
+      color: var(--ink-900);
+    }
   }
 
   .stat__label {
