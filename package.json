@@ -1,0 +1,18 @@
+{
+  "name": "karun-technologies-website",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketing website for Karun Technologies Inc. \u2014 built with Astro.",
+  "scripts": {
+    "dev": "astro dev --host 0.0.0.0",
+    "start": "astro dev --host 0.0.0.0",
+    "build": "astro build",
+    "preview": "astro preview --host 0.0.0.0",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.16.16",
+    "sharp": "^0.34.5"
+  }
+}

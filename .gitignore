@@ -1,0 +1,23 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs & env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.production
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# local tooling
+shot.mjs
+og.tmp.mjs
