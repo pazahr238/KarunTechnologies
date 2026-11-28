@@ -24,3 +24,7 @@ og.tmp.mjs
 
 # NOTE: deploy/ and karun-website-upload.zip are intentionally committed —
 # they are the ready-to-upload site, which is the deliverable for this repo.
+
+# distributable build package — delivered directly, not committed
+karun-website-upload.zip
+deploy/
