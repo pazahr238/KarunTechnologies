@@ -1,0 +1,140 @@
+---
+---
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta__panel" data-reveal="zoom">
+      <div class="cta__rings" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="cta__content">
+        <p class="cta__eyebrow">Ready when you are</p>
+        <h2 id="cta-title">Take the next step on your TRL path.</h2>
+        <p>
+          Whether you have a validated prototype or just a strong idea, a
+          30-minute conversation is usually enough to identify the next milestone.
+        </p>
+        <div class="cta__actions">
+          <a class="btn btn--light" href="#contact">
+            Book an intro call
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+          <a class="btn btn--outline-light" href="#contact">
+            Send a written inquiry
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cta {
+    padding-block: clamp(3rem, 6vw, 5rem);
+    background: #e7f2fb;
+  }
+
+  .cta__panel {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    padding: clamp(2.25rem, 5vw, 4rem);
+    background: linear-gradient(125deg, #03375f 0%, #0070c0 58%, #2f9fe0 100%);
+    box-shadow: 0 50px 90px -50px rgba(3, 55, 95, 0.85);
+    isolation: isolate;
+  }
+
+  .cta__panel::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 22px 22px;
+    mask-image: radial-gradient(ellipse 70% 90% at 80% 20%, #000, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 90% at 80% 20%, #000, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cta__rings {
+    position: absolute;
+    right: -8%;
+    top: 50%;
+    translate: 0 -50%;
+    width: min(520px, 60vw);
+    aspect-ratio: 1;
+    pointer-events: none;
+  }
+
+  .cta__rings span {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    animation: ripple 9s ease-out infinite;
+  }
+
+  .cta__rings span:nth-child(2) {
+    animation-delay: 3s;
+  }
+
+  .cta__rings span:nth-child(3) {
+    animation-delay: 6s;
+  }
+
+  @keyframes ripple {
+    0% {
+      transform: scale(0.55);
+      opacity: 0;
+    }
+    25% {
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1.35);
+      opacity: 0;
+    }
+  }
+
+  .cta__content {
+    position: relative;
+    z-index: 1;
+    max-width: 40rem;
+  }
+
+  .cta__eyebrow {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 0.9rem;
+  }
+
+  .cta h2 {
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  .cta p {
+    color: rgba(255, 255, 255, 0.84);
+    max-width: 32rem;
+    font-size: 1.01rem;
+  }
+
+  .cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 560px) {
+    .cta__actions .btn {
+      flex: 1 1 100%;
+      font-size: 0.85rem;
+    }
+  }
+</style>

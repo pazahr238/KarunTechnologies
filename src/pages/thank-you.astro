@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Thank you — Karun Technologies Inc."
+  description="Thank you for contacting Karun Technologies. We will respond within two business days."
+>
+  <section class="thanks">
+    <div class="container thanks__inner">
+      <span class="thanks__check" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M12 25.5 20.5 34 36.5 15" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </span>
+      <h1>Inquiry received.</h1>
+      <p>
+        Thank you for reaching out to Karun Technologies. Your inquiry is on its
+        way to our team and we will respond within two business days. For
+        anything else, write to
+        <a class="thanks__mail" href="mailto:info@karuntechnologies.com">info@karuntechnologies.com</a>.
+      </p>
+      <div class="thanks__actions">
+        <a class="btn" href="/">
+          Back to home
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M16 10H5M8.5 5.5 4 10l4.5 4.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <a class="btn btn--ghost" href="mailto:info@karuntechnologies.com">
+          More information
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .thanks {
+    min-height: 78vh;
+    display: grid;
+    place-items: center;
+    padding-block: clamp(6rem, 12vw, 9rem);
+    background: linear-gradient(180deg, #fff, var(--surface-alt));
+  }
+
+  .thanks__inner {
+    text-align: center;
+    max-width: 36rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .thanks__check {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: linear-gradient(140deg, var(--brand), var(--brand-300));
+    color: #fff;
+    box-shadow: 0 24px 50px -22px rgba(0, 112, 192, 0.7);
+    margin-bottom: 2rem;
+  }
+
+  .thanks__check svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .thanks h1 {
+    font-size: clamp(2rem, 4vw, 2.9rem);
+    margin-bottom: 1rem;
+  }
+
+  .thanks p {
+    color: var(--ink-500);
+    margin-bottom: 2rem;
+  }
+
+  .thanks__mail {
+    color: var(--brand-700);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 112, 192, 0.35);
+    text-underline-offset: 3px;
+    transition: color 0.25s var(--ease), text-decoration-color 0.25s var(--ease);
+  }
+
+  .thanks__mail:hover {
+    color: var(--brand);
+    text-decoration-color: var(--brand);
+  }
+
+  .thanks__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+  }
+</style>
